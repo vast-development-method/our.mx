@@ -1,11 +1,12 @@
 # Bingo test history
 
-Total runs: **39** · Passed: **36** · Failed: **3**
+Total runs: **40** · Passed: **37** · Failed: **3**
 
 Showing the most recent 10 runs. Counters include all recorded runs. Timestamps are UTC.
 
 | Run | Timestamp (UTC) | Result | Failures | Warnings | Findings |
 |---|---|---|---|---|---|
+| 40 | 2026-12-01T19:25:19Z | PASSED | 0 | 4 | [Summary](runs/40/summary.md) · [Text](runs/40/report.txt) · [JSON](runs/40/report.json) |
 | 39 | 2026-11-30T11:42:33Z | PASSED | 0 | 7 | [Summary](runs/39/summary.md) · [Text](runs/39/report.txt) · [JSON](runs/39/report.json) |
 | 38 | 2026-11-29T10:30:02Z | PASSED | 0 | 4 | [Summary](runs/38/summary.md) · [Text](runs/38/report.txt) · [JSON](runs/38/report.json) |
 | 37 | 2026-11-28T10:32:24Z | PASSED | 0 | 4 | [Summary](runs/37/summary.md) · [Text](runs/37/report.txt) · [JSON](runs/37/report.json) |
@@ -15,6 +16,5 @@ Showing the most recent 10 runs. Counters include all recorded runs. Timestamps 
 | 33 | 2026-11-24T12:34:29Z | PASSED | 0 | 4 | [Summary](runs/33/summary.md) · [Text](runs/33/report.txt) · [JSON](runs/33/report.json) |
 | 32 | 2026-11-23T10:51:58Z | PASSED | 0 | 4 | [Summary](runs/32/summary.md) · [Text](runs/32/report.txt) · [JSON](runs/32/report.json) |
 | 31 | 2026-11-22T09:51:35Z | FAILED | 1 | 8 | [Summary](runs/31/summary.md) · [Text](runs/31/report.txt) · [JSON](runs/31/report.json) |
-| 30 | 2026-11-21T09:55:03Z | PASSED | 0 | 7 | [Summary](runs/30/summary.md) · [Text](runs/30/report.txt) · [JSON](runs/30/report.json) |
 
 [Machine-readable history](history.json)
