@@ -1,4 +1,4 @@
-## :email: OctoMailTest report: :x: FAILED
+## :email: OctoMailTest report: :white_check_mark: PASSED
 
 | Target | |
 |---|---|
@@ -12,29 +12,21 @@
 | SMTPS port | [Bingo port] (default) |
 | Sieve port | [Bingo port] (default) |
 | Mode | `both` |
-| Started | 2026-11-22T09:48:56Z |
-| Duration | 2m 37s |
+| Started | 2026-12-03T00:32:18Z |
+| Duration | 2m 32s |
 | Version | OctoMailTest 1.0.1 |
 
 | Diagnostic | Result |
 |---|---|
-| Mail (`src/mail`) | :x: failed (exit 1) |
+| Mail (`src/mail`) | :white_check_mark: passed |
 | IMAP (`src/imap`) | :white_check_mark: passed |
 
-**Critical failures:** 1 / **Warnings:** 8
-
-### :x: Failures
-
-- SMTP: secure endpoint failed critical checks
+**Critical failures:** 0 / **Warnings:** 4
 
 ### :warning: Warnings
 
 - IMAP alternative — IMAP port [Bingo port]: Port [Bingo port] appears blocked/unreachable
 - IMAP alternative — IMAP port [Bingo port]: 1 critical endpoint check(s) failed
-- SMTP submission alternative — SMTP port [Bingo port]: Certificate expires in less than 30 days
-- SMTP submission alternative — SMTP port [Bingo port]: 1 critical endpoint check(s) failed
-- SMTPS required — SMTP port [Bingo port]: Certificate expires in less than 30 days
-- SMTPS required — SMTP port [Bingo port]: 1 critical endpoint check(s) failed
 - IMAP alternative port [Bingo port]: unavailable; it may be closed or unable to establish TLS. Protocol and authentication tests could not run.
 - The IMAP alternative failed; the required secure endpoint passed.
 
@@ -45,7 +37,7 @@
 #################################################
 # OctoMailTest 1.0.1 - GitHub Action report
 #################################################
-# Started:     2026-11-22T09:48:56Z
+# Started:     2026-12-03T00:32:18Z
 # Mode:        both
 # Domain:      [Bingo related host]
 # Host:        [Bingo host]
@@ -58,8 +50,8 @@
 # Sieve port:  [Bingo port] (default)
 # Config file: (none)
 # Runner:      Linux X64 (Bingo runner)
-# Workflow:    vast-development-method/[Bingo related host] run 31 (id 45009335380, attempt 1)
-# Run URL:     https://github.com/vast-development-method/[Bingo related host]/actions/runs/45009335380
+# Workflow:    vast-development-method/[Bingo related host] run 41 (id 47004037061, attempt 1)
+# Run URL:     https://github.com/vast-development-method/[Bingo related host]/actions/runs/47004037061
 #################################################
 
 =================================================
@@ -120,8 +112,8 @@ Port [Bingo port]: ✅ open
 =================================================
  IMAP alternative — IMAP port [Bingo port]
 =================================================
-[2026-11-22 09:49:03] ⚠️  IMAP alternative — IMAP port [Bingo port]: Port [Bingo port] appears blocked/unreachable
-[2026-11-22 09:49:03] ⚠️  IMAP alternative — IMAP port [Bingo port]: 1 critical endpoint check(s) failed
+[2026-12-03 00:32:24] ⚠️  IMAP alternative — IMAP port [Bingo port]: Port [Bingo port] appears blocked/unreachable
+[2026-12-03 00:32:24] ⚠️  IMAP alternative — IMAP port [Bingo port]: 1 critical endpoint check(s) failed
 =================================================
  IMAPS required — IMAP port [Bingo port]
 =================================================
@@ -182,9 +174,9 @@ a002 OK List completed (0.003 + 0.000 + 0.002 secs).
 =================================================
 * OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE LITERAL+ AUTH=PLAIN AUTH=LOGIN] [Bingo IMAP greeting]
 a001 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=DISPLAY THREAD=REFERENCES THREAD=REFS THREAD=ORDEREDSUBJECT MULTIAPPEND URL-PARTIAL CATENATE UNSELECT CHILDREN NAMESPACE UIDPLUS LIST-EXTENDED I18NLEVEL=1 CONDSTORE QRESYNC ESEARCH ESORT SEARCHRES WITHIN CONTEXT=SEARCH LIST-STATUS BINARY MOVE SNIPPET=FUZZY PREVIEW=FUZZY PREVIEW STATUS=SIZE SAVEDATE LITERAL+ NOTIFY METADATA SPECIAL-USE COMPRESS=DEFLATE QUOTA ACL RIGHTS=texk] Logged in
-a002 OK [READ-WRITE] Select completed (0.001 + 0.000 secs).
+a002 OK [READ-WRITE] Select completed (0.002 + 0.000 + 0.001 secs).
 + idling
-a003 OK Idle completed (3.004 + 3.004 + 3.003 secs).
+a003 OK Idle completed (3.004 + 3.003 + 3.003 secs).
 ✅ IDLE supported
 
 =================================================
@@ -233,8 +225,8 @@ SMTP submission alternative — smtp port [Bingo port]: TLS transport detected: 
 =================================================
 subject=[Bingo certificate identity]
 issuer=[Bingo certificate identity]
-notBefore=Sep 22 23:02:17 2026 GMT
-notAfter=Dec 21 23:02:16 2026 GMT
+notBefore=Nov 22 23:02:14 2026 GMT
+notAfter=Feb 20 23:02:13 2027 GMT
 
 =================================================
  SMTP STARTTLS capability
@@ -260,7 +252,7 @@ notAfter=Dec 21 23:02:16 2026 GMT
 === TLS client certificate not requested and not sent
 === TLS no client certificate set
 === TLS peer[0]   subject=[/CN=[Bingo host]]
-===               commonName=[[Bingo host]], subjectAltName=[DNS:[Bingo host]] notAfter=[2026-12-21T23:02:16Z]
+===               commonName=[[Bingo host]], subjectAltName=[DNS:[Bingo host]] notAfter=[2027-02-20T23:02:13Z]
 === TLS peer[1]   subject=[/C=US/O=Let's Encrypt/CN=YR1]
 ===               commonName=[YR1], subjectAltName=[] notAfter=[2028-09-02T23:59:59Z]
 === TLS peer[2]   subject=[/C=US/O=ISRG/CN=Root YR]
@@ -322,9 +314,9 @@ notAfter=Dec 21 23:02:16 2026 GMT
 =================================================
  Certificate expiration check
 =================================================
-Certificate expires: Dec 21 23:02:16 2026 GMT
-Days until expiration: 29
-[2026-11-22 09:50:12] ⚠️  SMTP submission alternative — SMTP port [Bingo port]: Certificate expires in less than 30 days
+Certificate expires: Feb 20 23:02:13 2027 GMT
+Days until expiration: 79
+✅ Certificate expiration OK
 
 =================================================
  Certificate hostname verification
@@ -352,7 +344,7 @@ TLS 1.1 not supported
 =================================================
 ✅ TLS 1.3 supported (optimal)
 
-[2026-11-22 09:50:20] ⚠️  SMTP submission alternative — SMTP port [Bingo port]: 1 critical endpoint check(s) failed
+✅ SMTP submission alternative — SMTP port [Bingo port]: all critical checks passed
 =================================================
  SMTPS required — SMTP port [Bingo port]
 =================================================
@@ -364,8 +356,8 @@ SMTPS required — smtp port [Bingo port]: TLS transport detected: implicit
 =================================================
 subject=[Bingo certificate identity]
 issuer=[Bingo certificate identity]
-notBefore=Sep 22 23:02:17 2026 GMT
-notAfter=Dec 21 23:02:16 2026 GMT
+notBefore=Nov 22 23:02:14 2026 GMT
+notAfter=Feb 20 23:02:13 2027 GMT
 
 =================================================
  SMTP implicit TLS capability
@@ -376,7 +368,7 @@ notAfter=Dec 21 23:02:16 2026 GMT
 === TLS client certificate not requested and not sent
 === TLS no client certificate set
 === TLS peer[0]   subject=[/CN=[Bingo host]]
-===               commonName=[[Bingo host]], subjectAltName=[DNS:[Bingo host]] notAfter=[2026-12-21T23:02:16Z]
+===               commonName=[[Bingo host]], subjectAltName=[DNS:[Bingo host]] notAfter=[2027-02-20T23:02:13Z]
 === TLS peer[1]   subject=[/C=US/O=Let's Encrypt/CN=YR1]
 ===               commonName=[YR1], subjectAltName=[] notAfter=[2028-09-02T23:59:59Z]
 === TLS peer[2]   subject=[/C=US/O=ISRG/CN=Root YR]
@@ -442,9 +434,9 @@ notAfter=Dec 21 23:02:16 2026 GMT
 =================================================
  Certificate expiration check
 =================================================
-Certificate expires: Dec 21 23:02:16 2026 GMT
-Days until expiration: 29
-[2026-11-22 09:50:37] ⚠️  SMTPS required — SMTP port [Bingo port]: Certificate expires in less than 30 days
+Certificate expires: Feb 20 23:02:13 2027 GMT
+Days until expiration: 79
+✅ Certificate expiration OK
 
 =================================================
  Certificate hostname verification
@@ -472,15 +464,15 @@ TLS 1.1 not supported
 =================================================
 ✅ TLS 1.3 supported (optimal)
 
-[2026-11-22 09:50:41] ⚠️  SMTPS required — SMTP port [Bingo port]: 1 critical endpoint check(s) failed
-[2026-11-22 09:50:41] ❌ SMTP: secure endpoint failed critical checks
+✅ SMTPS required — SMTP port [Bingo port]: all critical checks passed
+✅ SMTP: secure endpoint passed all critical checks
 
 =================================================
  Summary
 =================================================
-❌ Critical failures: 1
+✅ All critical checks passed
 ========================================
- Diagnostic completed with errors
+ Diagnostic completed successfully
 ========================================
 ----------------------------------------
 =================================================
@@ -530,7 +522,7 @@ a001 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=D
 * LIST (\HasNoChildren \Drafts) "/" [Bingo folder]
 * LIST (\HasNoChildren \Sent) "/" [Bingo folder]
 * LIST (\HasNoChildren) "/" [Bingo folder]
-a002 OK List completed (0.001 + 0.000 secs).
+a002 OK List completed (0.003 + 0.000 + 0.002 secs).
 * BYE [Bingo IMAP greeting]
 a003 OK Logout completed (0.001 + 0.000 secs).
 ✅ IMAP folder listing
@@ -543,15 +535,15 @@ Connecting to [Bingo IP]
 a001 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=DISPLAY THREAD=REFERENCES THREAD=REFS THREAD=ORDEREDSUBJECT MULTIAPPEND URL-PARTIAL CATENATE UNSELECT CHILDREN NAMESPACE UIDPLUS LIST-EXTENDED I18NLEVEL=1 CONDSTORE QRESYNC ESEARCH ESORT SEARCHRES WITHIN CONTEXT=SEARCH LIST-STATUS BINARY MOVE SNIPPET=FUZZY PREVIEW=FUZZY PREVIEW STATUS=SIZE SAVEDATE LITERAL+ NOTIFY METADATA SPECIAL-USE COMPRESS=DEFLATE QUOTA ACL RIGHTS=texk] Logged in
 * FLAGS (\Answered \Flagged \Deleted \Seen \Draft)
 * OK [Bingo IMAP greeting]
-* 56 EXISTS
+* 76 EXISTS
 * 2 RECENT
 * OK [Bingo IMAP greeting]
 * OK [Bingo IMAP greeting]
 * OK [Bingo IMAP greeting]
 * OK [Bingo IMAP greeting]
-a002 OK [READ-WRITE] Select completed (0.003 + 0.000 + 0.002 secs).
+a002 OK [READ-WRITE] Select completed (0.006 + 0.000 + 0.005 secs).
 + idling
-a003 OK Idle completed (4.004 + 4.003 + 4.003 secs).
+a003 OK Idle completed (4.004 + 4.004 + 4.003 secs).
 * BYE [Bingo IMAP greeting]
 a004 OK Logout completed (0.001 + 0.000 secs).
 ✅ IMAP SELECT INBOX
@@ -568,12 +560,12 @@ a004 OK Logout completed (0.001 + 0.000 secs).
 #################################################
 # OctoMailTest summary
 #################################################
-# Mail diagnostics:  FAILED (exit 1)
+# Mail diagnostics:  PASSED (exit 0)
 # IMAP diagnostics:  PASSED (exit 0)
-# Critical failures: 1
-# Warnings:          8
-# Finished:          2026-11-22T09:51:33Z (duration 2m 37s)
-# Result:            FAILED
+# Critical failures: 0
+# Warnings:          4
+# Finished:          2026-12-03T00:34:50Z (duration 2m 32s)
+# Result:            PASSED
 #################################################
 ```
 
