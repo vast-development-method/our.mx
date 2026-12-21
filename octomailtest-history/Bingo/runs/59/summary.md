@@ -12,8 +12,8 @@
 | SMTPS port | [Bingo port] (default) |
 | Sieve port | [Bingo port] (default) |
 | Mode | `both` |
-| Started | 2026-12-11T18:14:11Z |
-| Duration | 2m 32s |
+| Started | 2026-12-21T08:58:09Z |
+| Duration | 2m 33s |
 | Version | OctoMailTest 1.0.1 |
 
 | Diagnostic | Result |
@@ -37,7 +37,7 @@
 #################################################
 # OctoMailTest 1.0.1 - GitHub Action report
 #################################################
-# Started:     2026-12-11T18:14:11Z
+# Started:     2026-12-21T08:58:09Z
 # Mode:        both
 # Domain:      [Bingo related host]
 # Host:        [Bingo host]
@@ -50,8 +50,8 @@
 # Sieve port:  [Bingo port] (default)
 # Config file: (none)
 # Runner:      Linux X64 (Bingo runner)
-# Workflow:    vast-development-method/[Bingo related host] run 49 (id 48844993423, attempt 1)
-# Run URL:     https://github.com/vast-development-method/[Bingo related host]/actions/runs/48844993423
+# Workflow:    vast-development-method/[Bingo related host] run 59 (id 50764966498, attempt 1)
+# Run URL:     https://github.com/vast-development-method/[Bingo related host]/actions/runs/50764966498
 #################################################
 
 =================================================
@@ -112,8 +112,8 @@ Port [Bingo port]: ✅ open
 =================================================
  IMAP alternative — IMAP port [Bingo port]
 =================================================
-[2026-12-11 18:14:17] ⚠️  IMAP alternative — IMAP port [Bingo port]: Port [Bingo port] appears blocked/unreachable
-[2026-12-11 18:14:17] ⚠️  IMAP alternative — IMAP port [Bingo port]: 1 critical endpoint check(s) failed
+[2026-12-21 08:58:16] ⚠️  IMAP alternative — IMAP port [Bingo port]: Port [Bingo port] appears blocked/unreachable
+[2026-12-21 08:58:16] ⚠️  IMAP alternative — IMAP port [Bingo port]: 1 critical endpoint check(s) failed
 =================================================
  IMAPS required — IMAP port [Bingo port]
 =================================================
@@ -131,7 +131,7 @@ Peer certificate: [Bingo certificate identity]
 Hash used: SHA256
 Signature type: rsa_pss_rsae_sha256
 Verification: OK
-Peer Temp Key: X25519, 253 bits
+Negotiated TLS1.3 group: X25519MLKEM768
 DONE
 
 =================================================
@@ -159,13 +159,13 @@ a BAD Error in IMAP command received by server.
  IMAP LOGIN test (authentication only)
 =================================================
 a001 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=DISPLAY THREAD=REFERENCES THREAD=REFS THREAD=ORDEREDSUBJECT MULTIAPPEND URL-PARTIAL CATENATE UNSELECT CHILDREN NAMESPACE UIDPLUS LIST-EXTENDED I18NLEVEL=1 CONDSTORE QRESYNC ESEARCH ESORT SEARCHRES WITHIN CONTEXT=SEARCH LIST-STATUS BINARY MOVE SNIPPET=FUZZY PREVIEW=FUZZY PREVIEW STATUS=SIZE SAVEDATE LITERAL+ NOTIFY METADATA SPECIAL-USE COMPRESS=DEFLATE QUOTA ACL RIGHTS=texk] Logged in
-* LIST (\HasNoChildren \Archive) "/" [Bingo folder]
 * LIST (\HasNoChildren \Junk) "/" [Bingo folder]
+* LIST (\HasNoChildren \Archive) "/" [Bingo folder]
 * LIST (\HasNoChildren \Trash) "/" [Bingo folder]
-* LIST (\HasNoChildren \Drafts) "/" [Bingo folder]
 * LIST (\HasNoChildren \Sent) "/" [Bingo folder]
+* LIST (\HasNoChildren \Drafts) "/" [Bingo folder]
 * LIST (\HasNoChildren) "/" [Bingo folder]
-a002 OK List completed (0.003 + 0.000 + 0.002 secs).
+a002 OK List completed (0.002 + 0.000 + 0.002 secs).
 ✅ IMAP authentication successful
 ✅ Found 6 IMAP folders
 
@@ -174,9 +174,9 @@ a002 OK List completed (0.003 + 0.000 + 0.002 secs).
 =================================================
 * OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE LITERAL+ AUTH=PLAIN AUTH=LOGIN] [Bingo IMAP greeting]
 a001 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=DISPLAY THREAD=REFERENCES THREAD=REFS THREAD=ORDEREDSUBJECT MULTIAPPEND URL-PARTIAL CATENATE UNSELECT CHILDREN NAMESPACE UIDPLUS LIST-EXTENDED I18NLEVEL=1 CONDSTORE QRESYNC ESEARCH ESORT SEARCHRES WITHIN CONTEXT=SEARCH LIST-STATUS BINARY MOVE SNIPPET=FUZZY PREVIEW=FUZZY PREVIEW STATUS=SIZE SAVEDATE LITERAL+ NOTIFY METADATA SPECIAL-USE COMPRESS=DEFLATE QUOTA ACL RIGHTS=texk] Logged in
-a002 OK [READ-WRITE] Select completed (0.002 + 0.000 + 0.001 secs).
+a002 OK [READ-WRITE] Select completed (0.001 + 0.000 + 0.001 secs).
 + idling
-a003 OK Idle completed (3.004 + 3.003 + 3.003 secs).
+a003 OK Idle completed (3.004 + 3.004 + 3.003 secs).
 ✅ IDLE supported
 
 =================================================
@@ -238,14 +238,11 @@ notAfter=Feb 20 23:02:13 2027 GMT
 <-  [Bingo related host]
 <-  250-PIPELINING
 <-  250-SIZE 104857600
-<-  250-VRFY
 <-  250-ETRN
 <-  250-STARTTLS
 <-  250-ENHANCEDSTATUSCODES
 <-  250-8BITMIME
-<-  250-DSN
-<-  250-SMTPUTF8
-<-  250 CHUNKING
+<-  250 DSN
  -> STARTTLS
 <-  220 [Bingo SMTP greeting]
 === TLS started with cipher TLSv1.3:TLS_AES_256_GCM_SHA384:256
@@ -262,15 +259,15 @@ notAfter=Feb 20 23:02:13 2027 GMT
 <~  [Bingo related host]
 <~  250-PIPELINING
 <~  250-SIZE 104857600
-<~  250-VRFY
 <~  250-ETRN
 <~  250-AUTH PLAIN LOGIN
 <~  250-AUTH=PLAIN LOGIN
 <~  250-ENHANCEDSTATUSCODES
 <~  250-8BITMIME
-<~  250-DSN
-<~  250-SMTPUTF8
-<~  250 CHUNKING
+<~  250 DSN
+ ~> QUIT
+<~  221 2.0.0 Bye
+=== Connection closed with remote host.
 ✅ SMTP EHLO succeeded over STARTTLS
 
 =================================================
@@ -315,7 +312,7 @@ notAfter=Feb 20 23:02:13 2027 GMT
  Certificate expiration check
 =================================================
 Certificate expires: Feb 20 23:02:13 2027 GMT
-Days until expiration: 71
+Days until expiration: 61
 ✅ Certificate expiration OK
 
 =================================================
@@ -379,15 +376,12 @@ notAfter=Feb 20 23:02:13 2027 GMT
 <~  [Bingo related host]
 <~  250-PIPELINING
 <~  250-SIZE 104857600
-<~  250-VRFY
 <~  250-ETRN
 <~  250-AUTH PLAIN LOGIN
 <~  250-AUTH=PLAIN LOGIN
 <~  250-ENHANCEDSTATUSCODES
 <~  250-8BITMIME
-<~  250-DSN
-<~  250-SMTPUTF8
-<~  250 CHUNKING
+<~  250 DSN
  ~> QUIT
 <~  221 2.0.0 Bye
 === Connection closed with remote host.
@@ -435,7 +429,7 @@ notAfter=Feb 20 23:02:13 2027 GMT
  Certificate expiration check
 =================================================
 Certificate expires: Feb 20 23:02:13 2027 GMT
-Days until expiration: 71
+Days until expiration: 61
 ✅ Certificate expiration OK
 
 =================================================
@@ -516,11 +510,11 @@ Test 3: IMAP List Folders
 Connecting to [Bingo IP]
 * OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE LITERAL+ AUTH=PLAIN AUTH=LOGIN] [Bingo IMAP greeting]
 a001 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=DISPLAY THREAD=REFERENCES THREAD=REFS THREAD=ORDEREDSUBJECT MULTIAPPEND URL-PARTIAL CATENATE UNSELECT CHILDREN NAMESPACE UIDPLUS LIST-EXTENDED I18NLEVEL=1 CONDSTORE QRESYNC ESEARCH ESORT SEARCHRES WITHIN CONTEXT=SEARCH LIST-STATUS BINARY MOVE SNIPPET=FUZZY PREVIEW=FUZZY PREVIEW STATUS=SIZE SAVEDATE LITERAL+ NOTIFY METADATA SPECIAL-USE COMPRESS=DEFLATE QUOTA ACL RIGHTS=texk] Logged in
-* LIST (\HasNoChildren \Archive) "/" [Bingo folder]
 * LIST (\HasNoChildren \Junk) "/" [Bingo folder]
+* LIST (\HasNoChildren \Archive) "/" [Bingo folder]
 * LIST (\HasNoChildren \Trash) "/" [Bingo folder]
-* LIST (\HasNoChildren \Drafts) "/" [Bingo folder]
 * LIST (\HasNoChildren \Sent) "/" [Bingo folder]
+* LIST (\HasNoChildren \Drafts) "/" [Bingo folder]
 * LIST (\HasNoChildren) "/" [Bingo folder]
 a002 OK List completed (0.003 + 0.000 + 0.002 secs).
 * BYE [Bingo IMAP greeting]
@@ -535,13 +529,12 @@ Connecting to [Bingo IP]
 a001 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=DISPLAY THREAD=REFERENCES THREAD=REFS THREAD=ORDEREDSUBJECT MULTIAPPEND URL-PARTIAL CATENATE UNSELECT CHILDREN NAMESPACE UIDPLUS LIST-EXTENDED I18NLEVEL=1 CONDSTORE QRESYNC ESEARCH ESORT SEARCHRES WITHIN CONTEXT=SEARCH LIST-STATUS BINARY MOVE SNIPPET=FUZZY PREVIEW=FUZZY PREVIEW STATUS=SIZE SAVEDATE LITERAL+ NOTIFY METADATA SPECIAL-USE COMPRESS=DEFLATE QUOTA ACL RIGHTS=texk] Logged in
 * FLAGS (\Answered \Flagged \Deleted \Seen \Draft)
 * OK [Bingo IMAP greeting]
-* 92 EXISTS
+* 111 EXISTS
 * 2 RECENT
 * OK [Bingo IMAP greeting]
 * OK [Bingo IMAP greeting]
 * OK [Bingo IMAP greeting]
-* OK [Bingo IMAP greeting]
-a002 OK [READ-WRITE] Select completed (0.003 + 0.000 + 0.003 secs).
+a002 OK [READ-WRITE] Select completed (0.004 + 0.000 + 0.003 secs).
 + idling
 a003 OK Idle completed (4.004 + 4.003 + 4.003 secs).
 * BYE [Bingo IMAP greeting]
@@ -564,7 +557,7 @@ a004 OK Logout completed (0.001 + 0.000 secs).
 # IMAP diagnostics:  PASSED (exit 0)
 # Critical failures: 0
 # Warnings:          4
-# Finished:          2026-12-11T18:16:43Z (duration 2m 32s)
+# Finished:          2026-12-21T09:00:42Z (duration 2m 33s)
 # Result:            PASSED
 #################################################
 ```
