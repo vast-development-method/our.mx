@@ -2,10 +2,18 @@
   "schema_version": 1,
   "alias": "Bingo",
   "private": true,
-  "total_runs": 70,
-  "passed_runs": 67,
+  "total_runs": 71,
+  "passed_runs": 68,
   "failed_runs": 3,
   "runs": [
+    {
+      "number": 71,
+      "timestamp": "2027-01-01T09:52:08Z",
+      "status": "passed",
+      "exit_code": 0,
+      "failures": 0,
+      "warnings": 6
+    },
     {
       "number": 70,
       "timestamp": "2026-12-31T09:31:24Z",
@@ -77,14 +85,6 @@
       "exit_code": 0,
       "failures": 0,
       "warnings": 9
-    },
-    {
-      "number": 61,
-      "timestamp": "2026-12-23T08:52:32Z",
-      "status": "passed",
-      "exit_code": 0,
-      "failures": 0,
-      "warnings": 6
     }
   ]
 }
