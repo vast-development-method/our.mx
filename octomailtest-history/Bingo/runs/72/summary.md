@@ -1,7 +1,46 @@
+## :email: OctoMailTest report: :white_check_mark: PASSED
+
+| Target | |
+|---|---|
+| Domain | [Bingo related host] |
+| Host | [Bingo host] |
+| Mailbox | [Bingo email] |
+| IMAP port | [Bingo port] (default) |
+| IMAPS port | [Bingo port] (default) |
+| SMTP relay port | [Bingo port] (default) |
+| SMTP submission port | [Bingo port] (default) |
+| SMTPS port | [Bingo port] (default) |
+| Sieve port | [Bingo port] (default) |
+| Mode | `both` |
+| Started | 2027-01-02T09:12:29Z |
+| Duration | 2m 43s |
+| Version | OctoMailTest 1.0.1 |
+
+| Diagnostic | Result |
+|---|---|
+| Mail (`src/mail`) | :white_check_mark: passed |
+| IMAP (`src/imap`) | :white_check_mark: passed |
+
+**Critical failures:** 0 / **Warnings:** 7
+
+### :warning: Warnings
+
+- zen.spamhaus.org: lookup unavailable; listing status unknown (provider response 127.255.255.254)
+- IMAP alternative — IMAP port [Bingo port]: Port [Bingo port] appears blocked/unreachable
+- IMAP alternative — IMAP port [Bingo port]: 1 critical endpoint check(s) failed
+- Certificate expires in less than 60 days
+- Certificate expires in less than 60 days
+- IMAP alternative port [Bingo port]: unavailable; it may be closed or unable to establish TLS. Protocol and authentication tests could not run.
+- The IMAP alternative failed; the required secure endpoint passed.
+
+<details>
+<summary>:page_facing_up: Full report (report.txt)</summary>
+
+```text
 #################################################
 # OctoMailTest 1.0.1 - GitHub Action report
 #################################################
-# Started:     2026-12-24T08:54:37Z
+# Started:     2027-01-02T09:12:29Z
 # Mode:        both
 # Domain:      [Bingo related host]
 # Host:        [Bingo host]
@@ -14,8 +53,8 @@
 # Sieve port:  [Bingo port] (default)
 # Config file: (none)
 # Runner:      Linux X64 (Bingo runner)
-# Workflow:    vast-development-method/[Bingo related host] run 62 (id 51549874144, attempt 1)
-# Run URL:     https://github.com/vast-development-method/[Bingo related host]/actions/runs/51549874144
+# Workflow:    vast-development-method/[Bingo related host] run 72 (id 53276772619, attempt 1)
+# Run URL:     https://github.com/vast-development-method/[Bingo related host]/actions/runs/53276772619
 #################################################
 
 =================================================
@@ -46,7 +85,7 @@ Selector: mail
 =================================================
  SMTP relay port reachability ([Bingo host])
 =================================================
-[2026-12-24 08:54:43] ⚠️  SMTP relay port [Bingo port] appears blocked/unreachable
+Port [Bingo port]: ✅ open
 
 ========================================
  Mail Connectivity Diagnostic
@@ -68,7 +107,7 @@ Selector: mail
 =================================================
  Blacklist check (common RBLs)
 =================================================
-[2026-12-24 08:54:43] ⚠️  zen.spamhaus.org: lookup unavailable; listing status unknown (provider response 127.255.255.254)
+[2027-01-02 09:12:31] ⚠️  zen.spamhaus.org: lookup unavailable; listing status unknown (provider response 127.255.255.254)
 ✅ NOT listed on bl.spamcop.net
 ✅ NOT listed on b.barracudacentral.org
 ✅ NOT listed on dnsbl.sorbs.net
@@ -76,8 +115,8 @@ Selector: mail
 =================================================
  IMAP alternative — IMAP port [Bingo port]
 =================================================
-[2026-12-24 08:54:48] ⚠️  IMAP alternative — IMAP port [Bingo port]: Port [Bingo port] appears blocked/unreachable
-[2026-12-24 08:54:48] ⚠️  IMAP alternative — IMAP port [Bingo port]: 1 critical endpoint check(s) failed
+[2027-01-02 09:12:37] ⚠️  IMAP alternative — IMAP port [Bingo port]: Port [Bingo port] appears blocked/unreachable
+[2027-01-02 09:12:37] ⚠️  IMAP alternative — IMAP port [Bingo port]: 1 critical endpoint check(s) failed
 =================================================
  IMAPS required — IMAP port [Bingo port]
 =================================================
@@ -138,9 +177,9 @@ a002 OK List completed (0.003 + 0.000 + 0.002 secs).
 =================================================
 * OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE LITERAL+ AUTH=PLAIN AUTH=LOGIN] [Bingo IMAP greeting]
 a001 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=DISPLAY THREAD=REFERENCES THREAD=REFS THREAD=ORDEREDSUBJECT MULTIAPPEND URL-PARTIAL CATENATE UNSELECT CHILDREN NAMESPACE UIDPLUS LIST-EXTENDED I18NLEVEL=1 CONDSTORE QRESYNC ESEARCH ESORT SEARCHRES WITHIN CONTEXT=SEARCH LIST-STATUS BINARY MOVE SNIPPET=FUZZY PREVIEW=FUZZY PREVIEW STATUS=SIZE SAVEDATE LITERAL+ NOTIFY METADATA SPECIAL-USE COMPRESS=DEFLATE QUOTA ACL RIGHTS=texk] Logged in
-a002 OK [READ-WRITE] Select completed (0.001 + 0.000 + 0.001 secs).
+a002 OK [READ-WRITE] Select completed (0.002 + 0.000 + 0.002 secs).
 + idling
-a003 OK Idle completed (3.004 + 3.004 + 3.003 secs).
+a003 OK Idle completed (3.004 + 3.003 + 3.003 secs).
 ✅ IDLE supported
 
 =================================================
@@ -176,7 +215,7 @@ OK "Logout completed."
 =================================================
  SMTP banner test (relay port [Bingo port])
 =================================================
-[2026-12-24 08:55:38] ⚠️  No SMTP banner on relay port [Bingo port]
+220-[Bingo SMTP greeting]
 
 =================================================
  SMTP submission alternative — SMTP port [Bingo port]
@@ -276,8 +315,8 @@ notAfter=Feb 20 23:02:13 2027 GMT
  Certificate expiration check
 =================================================
 Certificate expires: Feb 20 23:02:13 2027 GMT
-Days until expiration: 58
-[2026-12-24 08:56:02] ⚠️  Certificate expires in less than 60 days
+Days until expiration: 49
+[2027-01-02 09:13:48] ⚠️  Certificate expires in less than 60 days
 
 =================================================
  Certificate hostname verification
@@ -393,8 +432,8 @@ notAfter=Feb 20 23:02:13 2027 GMT
  Certificate expiration check
 =================================================
 Certificate expires: Feb 20 23:02:13 2027 GMT
-Days until expiration: 58
-[2026-12-24 08:56:29] ⚠️  Certificate expires in less than 60 days
+Days until expiration: 49
+[2027-01-02 09:14:15] ⚠️  Certificate expires in less than 60 days
 
 =================================================
  Certificate hostname verification
@@ -480,7 +519,7 @@ a001 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=D
 * LIST (\HasNoChildren \Sent) "/" [Bingo folder]
 * LIST (\HasNoChildren \Drafts) "/" [Bingo folder]
 * LIST (\HasNoChildren) "/" [Bingo folder]
-a002 OK List completed (0.002 + 0.000 + 0.001 secs).
+a002 OK List completed (0.002 + 0.000 + 0.002 secs).
 * BYE [Bingo IMAP greeting]
 a003 OK Logout completed (0.001 + 0.000 secs).
 ✅ IMAP folder listing
@@ -493,14 +532,15 @@ Connecting to [Bingo IP]
 a001 OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE SORT SORT=DISPLAY THREAD=REFERENCES THREAD=REFS THREAD=ORDEREDSUBJECT MULTIAPPEND URL-PARTIAL CATENATE UNSELECT CHILDREN NAMESPACE UIDPLUS LIST-EXTENDED I18NLEVEL=1 CONDSTORE QRESYNC ESEARCH ESORT SEARCHRES WITHIN CONTEXT=SEARCH LIST-STATUS BINARY MOVE SNIPPET=FUZZY PREVIEW=FUZZY PREVIEW STATUS=SIZE SAVEDATE LITERAL+ NOTIFY METADATA SPECIAL-USE COMPRESS=DEFLATE QUOTA ACL RIGHTS=texk] Logged in
 * FLAGS (\Answered \Flagged \Deleted \Seen \Draft)
 * OK [Bingo IMAP greeting]
-* 117 EXISTS
+* 136 EXISTS
 * 2 RECENT
 * OK [Bingo IMAP greeting]
 * OK [Bingo IMAP greeting]
 * OK [Bingo IMAP greeting]
-a002 OK [READ-WRITE] Select completed (0.001 + 0.000 secs).
+a002 OK [READ-WRITE] Select completed (0.003 + 0.000 + 0.003 secs).
 + idling
-a003 OK Idle completed (4.003 + 4.003 + 4.002 secs).
+* OK [Bingo IMAP greeting]
+a003 OK Idle completed (4.003 + 4.002 + 4.002 secs).
 * BYE [Bingo IMAP greeting]
 a004 OK Logout completed (0.001 + 0.000 secs).
 ✅ IMAP SELECT INBOX
@@ -520,7 +560,10 @@ a004 OK Logout completed (0.001 + 0.000 secs).
 # Mail diagnostics:  PASSED (exit 0)
 # IMAP diagnostics:  PASSED (exit 0)
 # Critical failures: 0
-# Warnings:          9
-# Finished:          2026-12-24T08:57:26Z (duration 2m 49s)
+# Warnings:          7
+# Finished:          2027-01-02T09:15:12Z (duration 2m 43s)
 # Result:            PASSED
 #################################################
+```
+
+</details>
